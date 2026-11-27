@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "created": "2026-11-20",
+    "company": "Niblox Solutions",
+    "role": "Software Engineer Intern",
+    "location": "Rawalpindi",
+    "status": "offer",
+    "applied_date": "2026-06-10",
+    "interview_date": "2026-06-20",
+    "salary": 30000,
+    "notes": "Offer accepted — internship Jul–Aug 2026."
+  },
+  {
+    "id": 2,
+    "created": "2026-11-20",
+    "company": "TechHub Pakistan",
+    "role": "Junior Python Developer",
+    "location": "Islamabad",
+    "status": "interview",
+    "applied_date": "2026-11-15",
+    "interview_date": "2026-12-02",
+    "salary": 120000,
+    "notes": "Second round, bring portfolio."
+  },
+  {
+    "id": 3,
+    "created": "2026-11-20",
+    "company": "DataFlow Ltd",
+    "role": "Backend Developer",
+    "location": "Remote",
+    "status": "applied",
+    "applied_date": "2026-11-24",
+    "interview_date": null,
+    "salary": 150000,
+    "notes": ""
+  },
+  {
+    "id": 4,
+    "created": "2026-11-20",
+    "company": "CloudNine Systems",
+    "role": "Full-Stack Developer",
+    "location": "Lahore",
+    "status": "rejected",
+    "applied_date": "2026-10-05",
+    "interview_date": "2026-10-18",
+    "salary": 180000,
+    "notes": "Wanted 2+ years experience."
+  }
+]
